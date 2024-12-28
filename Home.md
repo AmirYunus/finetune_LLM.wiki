@@ -1,1 +1,1 @@
-Welcome to the finetune_LLM wiki!
+A comprehensive guide to understanding and implementing LLM fine-tuning, covering both theoretical foundations and practical implementation.
